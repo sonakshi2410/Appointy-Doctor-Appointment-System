@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Appointments — Appointy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar" id="mainNav"></header>
+
+<main class="page-wrap">
+  <section class="appointments-section">
+    <div class="container">
+      <div class="appointments-header">
+        <div>
+          <div class="section-title">My <span>Appointments</span></div>
+          <p style="color:var(--text2);font-size:.9rem;margin-top:6px">Manage all your bookings in one place</p>
+        </div>
+        <a href="doctors.html" class="btn btn-primary btn-sm">+ Book New</a>
+      </div>
+
+      <div class="appt-tabs" style="margin-bottom:28px">
+        <button class="appt-tab active" data-tab="upcoming">Upcoming</button>
+        <button class="appt-tab" data-tab="completed">Completed</button>
+        <button class="appt-tab" data-tab="cancelled">Cancelled</button>
+      </div>
+
+      <div id="appointmentsContent">
+        <div style="text-align:center;padding:60px;color:var(--text3)">
+          <div class="spinner" style="margin:0 auto 16px"></div>
+          Loading appointments...
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CHATBOT -->
+<button class="chatbot-fab" id="chatFab">💬</button>
+<div class="chatbot-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-avatar">🤖</div>
+    <div class="chat-header-info">
+      <div class="ch-name">Ayu — Health Assistant</div>
+      <div class="ch-status">🟢 Online</div>
+    </div>
+    <button class="chat-close" id="chatClose">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-foot">
+    <input class="chat-input" id="chatInput" placeholder="Ask me anything...">
+    <button class="chat-send" id="chatSend">→</button>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Profile — Appointy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar" id="mainNav"></header>
+
+<main class="page-wrap">
+  <div class="container" style="padding-top:32px;padding-bottom:32px">
+    <a href="doctors.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--text2);font-size:.9rem;font-weight:500;margin-bottom:24px;transition:var(--transition)" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text2)'">
+      ← Back to Doctors
+    </a>
+    <div id="profileContent">
+      <div style="text-align:center;padding:80px 24px;color:var(--text3)">
+        <div class="spinner" style="margin:0 auto 16px"></div>
+        Loading doctor profile...
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Booking Success Modal -->
+<div class="modal-overlay" id="bookingModal" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div style="text-align:center;margin-bottom:20px;font-size:3rem">🎉</div>
+    <div class="modal-title" style="text-align:center">Appointment Confirmed!</div>
+    <div class="modal-sub" style="text-align:center">Your booking is confirmed. You'll receive a reminder before your appointment.</div>
+    <div style="background:var(--bg);border-radius:var(--radius-sm);padding:20px;margin:20px 0">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;justify-content:space-between;font-size:.9rem">
+          <span style="color:var(--text2)">Doctor</span>
+          <span style="font-weight:700" id="modalDocName"></span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:.9rem">
+          <span style="color:var(--text2)">Date & Time</span>
+          <span style="font-weight:700" id="modalDate"></span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:.9rem">
+          <span style="color:var(--text2)">Type</span>
+          <span style="font-weight:700" id="modalType"></span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:.9rem">
+          <span style="color:var(--text2)">Fee</span>
+          <span style="font-weight:700;color:var(--primary)" id="modalFee"></span>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:12px">
+      <button class="btn btn-ghost btn-full" onclick="closeModal()">Close</button>
+      <a href="appointments.html" class="btn btn-primary btn-full">View Appointments</a>
+    </div>
+  </div>
+</div>
+
+<!-- CHATBOT -->
+<button class="chatbot-fab" id="chatFab">💬</button>
+<div class="chatbot-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-avatar">🤖</div>
+    <div class="chat-header-info">
+      <div class="ch-name">Ayu — Health Assistant</div>
+      <div class="ch-status">🟢 Online</div>
+    </div>
+    <button class="chat-close" id="chatClose">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-suggestions">
+    <div class="chat-suggest-btn" onclick="chatSuggest('How to book?')">How to book?</div>
+    <div class="chat-suggest-btn" onclick="chatSuggest('What is urgent consult?')">Urgent consult?</div>
+  </div>
+  <div class="chat-foot">
+    <input class="chat-input" id="chatInput" placeholder="Ask me anything...">
+    <button class="chat-send" id="chatSend">→</button>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>

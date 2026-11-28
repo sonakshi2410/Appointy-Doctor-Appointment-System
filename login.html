@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Appointy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="auth-page">
+
+  <!-- LEFT -->
+  <div class="auth-left">
+    <div class="auth-left-content">
+      <div class="auth-left-logo">Appoint<span>y</span></div>
+      <div class="auth-left-title">Your health journey starts here.</div>
+      <div class="auth-left-sub">Join 2 million patients who trust Appointy for seamless, intelligent healthcare booking.</div>
+      <div class="auth-left-features">
+        <div class="auth-feature">
+          <div class="af-icon">🤖</div>
+          <span>AI-powered doctor recommendations based on your symptoms</span>
+        </div>
+        <div class="auth-feature">
+          <div class="af-icon">⚡</div>
+          <span>Instant appointment confirmation with zero waiting</span>
+        </div>
+        <div class="auth-feature">
+          <div class="af-icon">🔒</div>
+          <span>Your health data is 100% private and secure</span>
+        </div>
+        <div class="auth-feature">
+          <div class="af-icon">📱</div>
+          <span>Video consultations from the comfort of your home</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="auth-right">
+    <div class="auth-form-wrap fade-in">
+      <div style="margin-bottom:32px">
+        <a href="index.html" style="font-family:'Fraunces',serif;font-size:1.5rem;font-weight:600;color:var(--primary)">Appoint<span style="color:var(--accent)">y</span></a>
+      </div>
+      <div class="auth-title">Welcome back 👋</div>
+      <div class="auth-sub">Sign in to your account to manage appointments and more.</div>
+
+      <form class="auth-form" id="loginForm">
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <div class="input-icon-wrap">
+            <span class="i-icon">📧</span>
+            <input type="email" id="email" class="form-input" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <div class="input-icon-wrap">
+            <span class="i-icon">🔒</span>
+            <input type="password" id="password" class="form-input" placeholder="Enter your password" required>
+            <span class="password-toggle" onclick="togglePassword('password')">👁️</span>
+          </div>
+        </div>
+
+        <div style="text-align:right;margin-top:-8px">
+          <a href="#" style="font-size:.85rem;color:var(--primary);font-weight:600">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-lg" style="margin-top:8px">
+          Sign In →
+        </button>
+
+        <div style="background:var(--primary-light);border-radius:var(--radius-sm);padding:14px;font-size:.82rem;color:var(--primary);text-align:center;border:1px solid rgba(37,99,235,.2)">
+          💡 <strong>Demo:</strong> Sign up first, then log in with your credentials.
+        </div>
+      </form>
+
+      <div class="auth-switch">
+        Don't have an account? <a href="signup.html">Create one for free →</a>
+      </div>
+
+      <div style="margin-top:32px;text-align:center">
+        <a href="index.html" style="font-size:.85rem;color:var(--text3)">← Back to homepage</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>
